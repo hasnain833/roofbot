@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 10, 10, 10;
+  --background-end-rgb: 0, 0, 0;
+
+  /* Premium Color Palette */
+  --primary-accent: 217 91% 60%;
+  /* Vibrant blue/cyan */
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    /* #fefefe */
+    --foreground: 0 0% 7%;
+    /* #131313 */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 0 0% 7%;
+    /* #131313 */
+    --primary-foreground: 0 0% 99%;
+    /* #fefefe */
+    --secondary: 0 0% 21%;
+    /* #353535 */
+    --secondary-foreground: 0 0% 99%;
+    /* #fefefe */
+    --muted: 0 0% 87%;
+    /* #dedede */
+    --muted-foreground: 0 0% 21%;
+    /* #353535 */
+    --accent: 0 0% 87%;
+    /* #dedede */
+    --accent-foreground: 0 0% 7%;
+    /* #131313 */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 99%;
+    --border: 0 0% 87%;
+    /* #dedede */
+    --input: 0 0% 87%;
+    /* #dedede */
+    --ring: 0 0% 21%;
+    /* #353535 */
+    --chart-1: 0 0% 7%;
+    --chart-2: 0 0% 21%;
+    --chart-3: 0 0% 87%;
+    --chart-4: 0 0% 0%;
+    --chart-5: 0 0% 99%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    /* #131313 */
+    --foreground: 0 0% 99%;
+    /* #fefefe */
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 99%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 99%;
+    --primary: 0 0% 99%;
+    /* #fefefe */
+    --primary-foreground: 0 0% 7%;
+    /* #131313 */
+    --secondary: 0 0% 21%;
+    /* #353535 */
+    --secondary-foreground: 0 0% 99%;
+    --muted: 0 0% 21%;
+    --muted-foreground: 0 0% 87%;
+    --accent: 0 0% 21%;
+    --accent-foreground: 0 0% 99%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 99%;
+    --border: 0 0% 21%;
+    --input: 0 0% 21%;
+    --ring: 0 0% 87%;
+    --chart-1: 0 0% 99%;
+    --chart-2: 0 0% 87%;
+    --chart-3: 0 0% 21%;
+    --chart-4: 0 0% 7%;
+    --chart-5: 0 0% 0%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  .glass {
+    @apply bg-white/[0.03] backdrop-blur-xl border border-white/[0.08];
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+
+  .bg-mesh {
+    background-image:
+      radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+      radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.animate-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 40px rgba(37, 99, 235, 0.6);
+  }
+}
+
+.btn-primary-glow {
+  animation: pulse-glow 3s infinite ease-in-out;
+}
