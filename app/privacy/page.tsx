@@ -1,8 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Shield, FileText, ArrowLeft } from 'lucide-react';
-import Link from 'next/link';
+import { Shield } from 'lucide-react';
 
 export default function PrivacyPolicy() {
     return (
@@ -10,11 +9,6 @@ export default function PrivacyPolicy() {
             <div className="absolute inset-0 bg-mesh opacity-10" />
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <Link href="/" className="inline-flex items-center text-neutral-500 hover:text-white transition-colors mb-12 group">
-                    <ArrowLeft size={16} className="mr-2 group-hover:-translate-x-1 transition-transform" />
-                    Back to Home
-                </Link>
-
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -64,7 +58,7 @@ export default function PrivacyPolicy() {
                                 Contact Us
                             </h2>
                             <p>
-                                If you have any questions about this Privacy Policy, please contact us at support@roofbot.ai.
+                                If you have any questions about this Privacy Policy, please contact us at griffinb@invictusconnect.com
                             </p>
                         </section>
                     </div>

@@ -1,8 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Cookie, ArrowLeft } from 'lucide-react';
-import Link from 'next/link';
+import { Cookie } from 'lucide-react';
 
 export default function CookiesPolicy() {
     return (
@@ -10,11 +9,6 @@ export default function CookiesPolicy() {
             <div className="absolute inset-0 bg-mesh opacity-10" />
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <Link href="/" className="inline-flex items-center text-neutral-500 hover:text-white transition-colors mb-12 group">
-                    <ArrowLeft size={16} className="mr-2 group-hover:-translate-x-1 transition-transform" />
-                    Back to Home
-                </Link>
-
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -41,7 +35,7 @@ export default function CookiesPolicy() {
                         <section>
                             <h2 className="text-white text-xl font-bold mb-4 italic tracking-tight flex items-center gap-3">
                                 <div className="h-1.5 w-1.5 rounded-full bg-blue-500" />
-                                How RoofBot Uses Cookies
+                                How Invictus Connect Uses Cookies
                             </h2>
                             <p>
                                 When you use and access the Service, we may place a number of cookies files in your web browser. We use cookies for the following purposes: to enable certain functions of the Service, to provide analytics, and to store your preferences.

@@ -1,18 +1,18 @@
-import './globals.css';
-import type { Metadata } from 'next';
-import { Outfit } from 'next/font/google';
-import Navigation from '@/components/Header';
-import Footer from '@/components/Footer';
+import "./globals.css";
+import type { Metadata } from "next";
+import { Outfit } from "next/font/google";
+import Navigation from "@/components/Header";
+import Footer from "@/components/Footer";
 
-const outfit = Outfit({ subsets: ['latin'] });
+const outfit = Outfit({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'RoofBot | Premium Roofing Lead Generation',
+  title: "Invictus Connect | Premium Roofing Lead Generation",
   icons: {
-    icon: '/favicon.png',
+    icon: "/favicon.png",
   },
   description:
-    'Helping roofing companies generate consistent, high-quality leads through paid advertising. Expert Facebook and Instagram ad campaign management.',
+    "Helping roofing companies generate consistent, high-quality leads through paid advertising. Expert Facebook and Instagram ad campaign management.",
 };
 
 export default function RootLayout({
@@ -22,7 +22,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${outfit.className} bg-[#050505] selection:bg-primary/30`}>
+      <body
+        className={`${outfit.className} bg-[#050505] selection:bg-primary/30`}>
         <Navigation />
         <main>{children}</main>
         <Footer />

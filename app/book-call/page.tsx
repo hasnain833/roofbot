@@ -81,7 +81,7 @@ export default function BookCall() {
           {/* Calendly Inline Widget */}
           <div
             className="calendly-inline-widget w-full h-full"
-            data-url="https://calendly.com/hasnainaftab87/30min" // REPLACE WITH YOUR CALENDLY LINK
+            data-url="https://calendly.com/griffinbuehler/strategy-call?hide_gdpr_banner=1"
             style={{ minWidth: "320px", height: "100%" }}
           />
         </motion.div>
